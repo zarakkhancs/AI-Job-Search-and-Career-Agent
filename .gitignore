@@ -11,3 +11,7 @@ node_modules/
 
 # Generated application packages
 exports/
+
+backend/stage2/
+stage3/course-demo/my-agent.jar
+stage3/course-demo/results/
