@@ -1,0 +1,38 @@
+﻿{
+    "input_id":  "step-1",
+    "status":  "completed",
+    "output":  "Please provide the resume skills and job skills so I can calculate the match score.",
+    "error":  null,
+    "capture_status":  {
+                           "file_snapshot":  {
+                                                 "status":  "complete",
+                                                 "reasons":  [
+
+                                                             ]
+                                             },
+                           "file_diff":  {
+                                             "status":  "complete",
+                                             "reasons":  [
+
+                                                         ]
+                                         },
+                           "logs":  {
+                                        "status":  "skipped",
+                                        "reasons":  [
+
+                                                    ]
+                                    },
+                           "sensitive_scan":  {
+                                                  "status":  "complete",
+                                                  "reasons":  [
+
+                                                              ]
+                                              },
+                           "traces":  {
+                                          "status":  "complete",
+                                          "reasons":  [
+
+                                                      ]
+                                      }
+                       }
+}

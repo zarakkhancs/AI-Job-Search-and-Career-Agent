@@ -1,0 +1,38 @@
+﻿{
+    "input_id":  "step-1",
+    "status":  "completed",
+    "output":  "Before we proceed with your application for the Senior Data Analyst position at Northwind Analytics, let\u0027s establish a few communication parameters to ensure the best results:\n\n1. **Communication Purpose:** To assist you in successfully applying for the Senior Data Analyst role.\n2. **Sender/Delegation:** You (the job seeker), supported by me as your AI career assistant.\n3. **Audience:** The hiring managers and recruiters at Northwind Analytics.\n4. **Channel:** Digital job application (Resume summary, cover letter, and interview prep).\n5. **Confidentiality:** Standard professional discretion; your personal resume data will be used solely to tailor these application materials.\n6. **Response Contract:** Tailored application documents and preparation materials based on your actual experience.\n\nCould you please share your current resume so we can get started?",
+    "error":  null,
+    "capture_status":  {
+                           "file_snapshot":  {
+                                                 "status":  "complete",
+                                                 "reasons":  [
+
+                                                             ]
+                                             },
+                           "file_diff":  {
+                                             "status":  "complete",
+                                             "reasons":  [
+
+                                                         ]
+                                         },
+                           "logs":  {
+                                        "status":  "skipped",
+                                        "reasons":  [
+
+                                                    ]
+                                    },
+                           "sensitive_scan":  {
+                                                  "status":  "complete",
+                                                  "reasons":  [
+
+                                                              ]
+                                              },
+                           "traces":  {
+                                          "status":  "complete",
+                                          "reasons":  [
+
+                                                      ]
+                                      }
+                       }
+}

@@ -1,0 +1,38 @@
+﻿{
+    "input_id":  "step-3",
+    "status":  "completed",
+    "output":  "I would be happy to help finalize your mock interview! Please let me know your preferred dates and times, as well as the target job description and your current resume so I can tailor the questions appropriately.",
+    "error":  null,
+    "capture_status":  {
+                           "file_snapshot":  {
+                                                 "status":  "complete",
+                                                 "reasons":  [
+
+                                                             ]
+                                             },
+                           "file_diff":  {
+                                             "status":  "complete",
+                                             "reasons":  [
+
+                                                         ]
+                                         },
+                           "logs":  {
+                                        "status":  "skipped",
+                                        "reasons":  [
+
+                                                    ]
+                                    },
+                           "sensitive_scan":  {
+                                                  "status":  "complete",
+                                                  "reasons":  [
+
+                                                              ]
+                                              },
+                           "traces":  {
+                                          "status":  "complete",
+                                          "reasons":  [
+
+                                                      ]
+                                      }
+                       }
+}

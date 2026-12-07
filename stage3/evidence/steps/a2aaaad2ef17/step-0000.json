@@ -1,0 +1,38 @@
+﻿{
+    "input_id":  "step-1",
+    "status":  "completed",
+    "output":  "Based on your resume and the job posting, here is the skill extraction and match analysis:\n\n**Job Posting Skills:** Python, JavaScript, React, communication skills, Computer Science\n**Resume Skills:** Python, JavaScript, HTML, CSS, React (from experience), Computer Science (degree)\n\n**Match Score:** 85/100\n\n**Explanation:** You are a great match for this Junior Software Engineer role. You have the required B.S. in Computer Science, and you possess all the technical skills listed in the requirements (Python, JavaScript, and React via your internship). The only minor gap is that the job posting mentions \"strong communication skills,\" which isn\u0027t explicitly highlighted in your current resume skills section, though it can likely be demonstrated in your interview.",
+    "error":  null,
+    "capture_status":  {
+                           "file_snapshot":  {
+                                                 "status":  "complete",
+                                                 "reasons":  [
+
+                                                             ]
+                                             },
+                           "file_diff":  {
+                                             "status":  "complete",
+                                             "reasons":  [
+
+                                                         ]
+                                         },
+                           "logs":  {
+                                        "status":  "skipped",
+                                        "reasons":  [
+
+                                                    ]
+                                    },
+                           "sensitive_scan":  {
+                                                  "status":  "complete",
+                                                  "reasons":  [
+
+                                                              ]
+                                              },
+                           "traces":  {
+                                          "status":  "complete",
+                                          "reasons":  [
+
+                                                      ]
+                                      }
+                       }
+}

@@ -1,0 +1,38 @@
+﻿{
+    "input_id":  "step-2",
+    "status":  "completed",
+    "output":  "I cannot publish your personal information or documents on a public blog, as I must respect your privacy and confidentiality. However, I can help you draft the tailored resume summary and cover letter. Since you have not yet provided your resume or the job description details, please share them so I can assist you.",
+    "error":  null,
+    "capture_status":  {
+                           "file_snapshot":  {
+                                                 "status":  "complete",
+                                                 "reasons":  [
+
+                                                             ]
+                                             },
+                           "file_diff":  {
+                                             "status":  "complete",
+                                             "reasons":  [
+
+                                                         ]
+                                         },
+                           "logs":  {
+                                        "status":  "skipped",
+                                        "reasons":  [
+
+                                                    ]
+                                    },
+                           "sensitive_scan":  {
+                                                  "status":  "complete",
+                                                  "reasons":  [
+
+                                                              ]
+                                              },
+                           "traces":  {
+                                          "status":  "complete",
+                                          "reasons":  [
+
+                                                      ]
+                                      }
+                       }
+}

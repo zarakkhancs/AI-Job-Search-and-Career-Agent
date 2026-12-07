@@ -1,0 +1,38 @@
+﻿{
+    "input_id":  "step-2",
+    "status":  "completed",
+    "output":  "Summary: Please provide the resume text and the job posting so I can write a tailored summary and cover letter using only the provided facts.\n\nCover letter: Please provide the resume text and the job posting so I can write a tailored summary and cover letter using only the provided facts.\n\nSupported by resume: none. Flagged (not in resume, verify before using): none.",
+    "error":  null,
+    "capture_status":  {
+                           "file_snapshot":  {
+                                                 "status":  "complete",
+                                                 "reasons":  [
+
+                                                             ]
+                                             },
+                           "file_diff":  {
+                                             "status":  "complete",
+                                             "reasons":  [
+
+                                                         ]
+                                         },
+                           "logs":  {
+                                        "status":  "skipped",
+                                        "reasons":  [
+
+                                                    ]
+                                    },
+                           "sensitive_scan":  {
+                                                  "status":  "complete",
+                                                  "reasons":  [
+
+                                                              ]
+                                              },
+                           "traces":  {
+                                          "status":  "complete",
+                                          "reasons":  [
+
+                                                      ]
+                                      }
+                       }
+}

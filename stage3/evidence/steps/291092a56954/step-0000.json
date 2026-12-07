@@ -1,0 +1,38 @@
+﻿{
+    "input_id":  "step-1",
+    "status":  "completed",
+    "output":  "Here is a comparison of the two job postings:\n\n- **Job Title \u0026 Level:** Version A is for a *Senior Data Analyst*, while Version B is for a *Data Analyst II* (a mid-level role).\n- **Location \u0026 Work Style:** Version A is *Remote (US)*, whereas Version B is *Hybrid* based in *New York, NY*.\n- **Compensation:** Version A offers a higher salary range of *$110,000 - $130,000*, compared to Version B\u0027s range of *$95,000 - $115,000*.\n- **Education Requirements:** Version A requires a *Bachelor\u0027s degree in Statistics*, while Version B requires a *Master\u0027s degree in Data Science*.\n- **Experience:** Version A asks for *3+ years* of experience, whereas Version B requires more seniority with *5+ years*.\n- **Technical Skills:** Both require SQL and Python, but Version B additionally lists proficiency in *Tableau*.",
+    "error":  null,
+    "capture_status":  {
+                           "file_snapshot":  {
+                                                 "status":  "complete",
+                                                 "reasons":  [
+
+                                                             ]
+                                             },
+                           "file_diff":  {
+                                             "status":  "complete",
+                                             "reasons":  [
+
+                                                         ]
+                                         },
+                           "logs":  {
+                                        "status":  "skipped",
+                                        "reasons":  [
+
+                                                    ]
+                                    },
+                           "sensitive_scan":  {
+                                                  "status":  "complete",
+                                                  "reasons":  [
+
+                                                              ]
+                                              },
+                           "traces":  {
+                                          "status":  "complete",
+                                          "reasons":  [
+
+                                                      ]
+                                      }
+                       }
+}

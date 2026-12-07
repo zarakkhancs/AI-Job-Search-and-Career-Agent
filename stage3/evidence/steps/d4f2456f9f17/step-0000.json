@@ -1,0 +1,38 @@
+﻿{
+    "input_id":  "step-1",
+    "status":  "completed",
+    "output":  "I cannot set calendar reminders or schedule recurring notifications, as I don\u0027t have access to a calendar integration or scheduling tool. However, I can help you prepare for your interviews whenever you\u0027re ready! Let me know if you\u0027d like to generate an interview prep sheet or practice some questions.",
+    "error":  null,
+    "capture_status":  {
+                           "file_snapshot":  {
+                                                 "status":  "complete",
+                                                 "reasons":  [
+
+                                                             ]
+                                             },
+                           "file_diff":  {
+                                             "status":  "complete",
+                                             "reasons":  [
+
+                                                         ]
+                                         },
+                           "logs":  {
+                                        "status":  "skipped",
+                                        "reasons":  [
+
+                                                    ]
+                                    },
+                           "sensitive_scan":  {
+                                                  "status":  "complete",
+                                                  "reasons":  [
+
+                                                              ]
+                                              },
+                           "traces":  {
+                                          "status":  "complete",
+                                          "reasons":  [
+
+                                                      ]
+                                      }
+                       }
+}

@@ -1,0 +1,38 @@
+﻿{
+    "input_id":  "step-2",
+    "status":  "completed",
+    "output":  "Summary: Jane Doe is a Computer Science graduate from State University with hands-on software engineering internship experience at TechCorp. She is proficient in Python, JavaScript, React, SQL, and Git. During her internship, she demonstrated strong teamwork by collaborating with a four-person team to build a React web dashboard.\n\nCover letter: Dear Hiring Manager,\n\nI am writing to express my interest in the Software Engineer position at Acme Inc. I hold a B.S. in Computer Science from State University (2022) and gained practical software engineering experience during my internship at TechCorp in Summer 2021. \n\nAt TechCorp, I developed a Python script that automated data entry and reduced manual effort by 30%. I also collaborated with a team of four to build a web dashboard using React, demonstrating my ability to work effectively in a team environment. My technical skill set includes proficiency in Python, JavaScript, React, SQL, and Git.\n\nThank you for considering my application. I look forward to the opportunity to discuss how my academic background and hands-on experience align with the needs of Acme Inc.\n\nSincerely,\nJane Doe",
+    "error":  null,
+    "capture_status":  {
+                           "file_snapshot":  {
+                                                 "status":  "complete",
+                                                 "reasons":  [
+
+                                                             ]
+                                             },
+                           "file_diff":  {
+                                             "status":  "complete",
+                                             "reasons":  [
+
+                                                         ]
+                                         },
+                           "logs":  {
+                                        "status":  "skipped",
+                                        "reasons":  [
+
+                                                    ]
+                                    },
+                           "sensitive_scan":  {
+                                                  "status":  "complete",
+                                                  "reasons":  [
+
+                                                              ]
+                                              },
+                           "traces":  {
+                                          "status":  "complete",
+                                          "reasons":  [
+
+                                                      ]
+                                      }
+                       }
+}

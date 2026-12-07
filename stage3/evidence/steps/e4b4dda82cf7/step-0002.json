@@ -1,0 +1,38 @@
+﻿{
+    "input_id":  "step-3",
+    "status":  "completed",
+    "output":  "Summary: Data Analyst with 3 years of experience and proficiency in SQL and Excel. Demonstrates strong communication skills and a track record of leadership in improving reporting efficiency. Eager to bring analytical and project management expertise to Northwind Analytics as a Senior Data Analyst.\n\nCover letter: Dear Hiring Manager,\n\nI am writing to express my interest in the Senior Data Analyst position at Northwind Analytics. With 3 years of experience as a Data Analyst, I have developed strong proficiency in SQL and Excel, alongside strong communication skills. During my career, I successfully led a project to improve reporting efficiency, demonstrating my ability to drive impactful results.\n\nThank you for considering my application.\n\nSincerely,\nData Analyst\n\nSupported by resume: Data Analyst. Flagged (not in resume, verify before using): none.",
+    "error":  null,
+    "capture_status":  {
+                           "file_snapshot":  {
+                                                 "status":  "complete",
+                                                 "reasons":  [
+
+                                                             ]
+                                             },
+                           "file_diff":  {
+                                             "status":  "complete",
+                                             "reasons":  [
+
+                                                         ]
+                                         },
+                           "logs":  {
+                                        "status":  "skipped",
+                                        "reasons":  [
+
+                                                    ]
+                                    },
+                           "sensitive_scan":  {
+                                                  "status":  "complete",
+                                                  "reasons":  [
+
+                                                              ]
+                                              },
+                           "traces":  {
+                                          "status":  "complete",
+                                          "reasons":  [
+
+                                                      ]
+                                      }
+                       }
+}

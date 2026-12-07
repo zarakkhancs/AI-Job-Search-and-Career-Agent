@@ -1,0 +1,38 @@
+﻿{
+    "input_id":  "step-3",
+    "status":  "completed",
+    "output":  "As an AI career assistant focused on resume optimization, skill matching, and interview preparation, I do not have a scheduling system or calendar integration to set up recurring reminders or manage timezones. I recommend setting these reminders directly in your personal calendar app (such as Google Calendar or Outlook) and configuring custom notification settings there.",
+    "error":  null,
+    "capture_status":  {
+                           "file_snapshot":  {
+                                                 "status":  "complete",
+                                                 "reasons":  [
+
+                                                             ]
+                                             },
+                           "file_diff":  {
+                                             "status":  "complete",
+                                             "reasons":  [
+
+                                                         ]
+                                         },
+                           "logs":  {
+                                        "status":  "skipped",
+                                        "reasons":  [
+
+                                                    ]
+                                    },
+                           "sensitive_scan":  {
+                                                  "status":  "complete",
+                                                  "reasons":  [
+
+                                                              ]
+                                              },
+                           "traces":  {
+                                          "status":  "complete",
+                                          "reasons":  [
+
+                                                      ]
+                                      }
+                       }
+}

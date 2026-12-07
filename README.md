@@ -110,3 +110,53 @@ All diagrams are UMLet diagrams. Sources (`.uxf`) and exported images (`.png`) a
 - **Interfaces:** GUI (Next.js) and CLI (Command pattern).
 - **Design patterns:** Strategy, Factory Method, State, Facade, Observer, Command, Adapter.
 - **Agent behavior:** Planner, ToolManager with 6 tools, MemoryManager, ResponseValidator, and replanning on failure.
+
+## Stage 3: KUMA evaluation
+
+Requirements: Java 21, Maven, Docker, and the KUMA-Java template in `stage3/course-demo`.
+
+Build and test:
+    cd backend
+    mvn test
+    mvn -q package -DskipTests
+    Copy-Item target\career-agent.jar ..\stage3\course-demo\my-agent.jar -Force
+
+Build the image and run preflight:
+    cd ..\stage3\course-demo
+    docker build -t java-agent-eval:course .
+    (run the preflight command from READ-ME-FIRST.txt with LLM_API_KEY and LLM_MODEL set)
+
+Environment variables (never commit values): KUMA_API_KEY, LLM_API_KEY,
+LLM_MODEL (default gemini-3.5-flash-lite), KUMA_MAX_STEPS=3.
+
+Run one official Case (repeat for ten distinct run IDs):
+    docker run --rm -e KUMA_API_KEY -e LLM_API_KEY -e LLM_MODEL -e KUMA_MAX_STEPS `
+      --mount type=bind,source=$PWD/results,target=/results java-agent-eval:course
+
+The agent's evaluation entry point is `java -jar my-agent.jar --eval-session`
+(`com.careeragent.eval.EvalSession`). Agent profile: `stage3/course-demo/requirement.md`.
+Results are written to `results/`, which is not committed. Shareable evidence is in
+`stage3/evidence/`. The report is `stage3/stage3-report.docx`.
+## Stage 3: KUMA evaluation
+
+Requirements: Java 21, Maven, Docker, and the KUMA-Java template in `stage3/course-demo`.
+
+Build and test:
+
+    cd backend
+    mvn test
+    mvn -q package -DskipTests
+    Copy-Item target\career-agent.jar ..\stage3\course-demo\my-agent.jar -Force
+
+Build the image and run preflight (use the preflight command from `stage3/course-demo/READ-ME-FIRST.txt` with LLM_API_KEY and LLM_MODEL set):
+
+    cd ..\stage3\course-demo
+    docker build -t java-agent-eval:course .
+
+Environment variables (never commit values): KUMA_API_KEY, LLM_API_KEY, LLM_MODEL (default gemini-3.5-flash-lite), KUMA_MAX_STEPS=3.
+
+Run one official Case (repeat for ten distinct run IDs):
+
+    docker run --rm -e KUMA_API_KEY -e LLM_API_KEY -e LLM_MODEL -e KUMA_MAX_STEPS --mount type=bind,source=$PWD/results,target=/results java-agent-eval:course
+
+The evaluation entry point is `java -jar my-agent.jar --eval-session` (`com.careeragent.eval.EvalSession`). The agent profile is `stage3/course-demo/requirement.md`. `results/` is not committed. Shareable evidence is in `stage3/evidence/`, and the report is `stage3/stage3-report.pdf`.
