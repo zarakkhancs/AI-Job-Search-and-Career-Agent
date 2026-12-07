@@ -54,6 +54,22 @@ class AppConfigTest {
     }
 
     @Test
+    void environmentModelOverridesFile(@TempDir Path dir) throws IOException {
+        Path env = dir.resolve(".env");
+        Files.writeString(env, "LLM_MODEL=from-file\n");
+        AppConfig cfg = AppConfig.load(env, Map.of("LLM_MODEL", "from-env"));
+        assertEquals("from-env", cfg.getModel());
+    }
+
+    @Test
+    void defaultModelAppliesWhenNeitherFileNorEnvironmentSetsIt(@TempDir Path dir) throws IOException {
+        Path env = dir.resolve(".env");
+        Files.writeString(env, "LLM_API_KEY=present\n");
+        AppConfig cfg = AppConfig.load(env, Map.of());
+        assertEquals("gemini-3.5-flash-lite", cfg.getModel());
+    }
+
+    @Test
     void loadWorksWhenFileDoesNotExist(@TempDir Path dir) throws IOException {
         AppConfig cfg = AppConfig.load(dir.resolve("missing.env"), Map.of());
         assertThrows(ConfigException.class, cfg::getApiKey);

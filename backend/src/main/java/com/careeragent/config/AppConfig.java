@@ -23,8 +23,10 @@ public class AppConfig {
         if (Files.exists(envFile)) {
             merged.putAll(parse(Files.readAllLines(envFile)));
         }
-        if (environment.containsKey(API_KEY_NAME)) {
-            merged.put(API_KEY_NAME, environment.get(API_KEY_NAME));
+        for (String name : List.of(API_KEY_NAME, "LLM_MODEL")) {
+            if (environment.containsKey(name)) {
+                merged.put(name, environment.get(name));
+            }
         }
         return new AppConfig(merged);
     }
@@ -58,7 +60,7 @@ public class AppConfig {
 
     public String getModel() {
         String m = values.get("LLM_MODEL");
-        return (m == null || m.isBlank()) ? "gemini-2.5-flash" : m;
+        return (m == null || m.isBlank()) ? "gemini-3.5-flash-lite" : m;
     }
 
     public String getApiKey() {

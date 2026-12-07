@@ -16,11 +16,26 @@ import com.careeragent.cli.PrepCommand;
 import com.careeragent.cli.ResumeCommand;
 import com.careeragent.cli.StatsCommand;
 import com.careeragent.cli.TrackCommand;
+import com.careeragent.eval.EvalSession;
 import java.io.IOException;
 import java.nio.file.Path;
 
 public class Main {
     public static void main(String[] args) throws IOException {
+        if (args.length > 0 && args[0].equals("--eval-session")) {
+            if (args.length != 1) {
+                System.err.println("Usage: java -jar career-agent.jar --eval-session");
+                System.exit(2);
+            }
+            try {
+                AppContext ctx = AppContext.load();
+                EvalSession.run(System.in, System.out, System.err, ctx.agent);
+            } catch (Exception e) {
+                System.err.println("Evaluation failed: " + e.getMessage());
+                System.exit(1);
+            }
+            return;
+        }
         if (args.length > 0 && args[0].equalsIgnoreCase("serve")) {
             int port = args.length > 1 ? Integer.parseInt(args[1]) : 7070;
             new ApiServer(AppContext.load()).start(port);
